@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mlokozi Electrical Tools - Buy Electrical Equipment in Tanzania</title>
+    <meta name="description" content="Shop for high-quality electrical tools and equipment in Tanzania. Power tools, hand tools, measuring tools, and more. Fast delivery, secure payments.">
+    <meta name="keywords" content="buy drill tanzania, electronic tools dar es salaam, electrical equipment, power tools, hand tools">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="Mlokozi Electrical Tools Logo">
+                <h1>Mlokozi Electrical Tools</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="pages/products.html">Products</a></li>
+                    <li><a href="pages/categories.html">Categories</a></li>
+                    <li><a href="pages/cart.html">Cart <span id="cart-count">0</span></a></li>
+                    <li><a href="pages/account.html">Account</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="search-bar">
+                <input type="text" id="search" placeholder="Search for tools...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="language-switch">
+                <button id="lang-en">EN</button>
+                <button id="lang-sw">SW</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Welcome to Mlokozi Electrical Tools</h2>
+            <p>Your trusted source for quality electrical equipment in Tanzania</p>
+            <a href="pages/products.html" class="btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2>Product Categories</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Power Tools</h3>
+                    <p>Drills, grinders, and more</p>
+                    <a href="pages/products.html?category=power" class="btn-secondary">View</a>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Hand Tools</h3>
+                    <p>Screwdrivers, pliers, etc.</p>
+                    <a href="pages/products.html?category=hand" class="btn-secondary">View</a>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-ruler"></i>
+                    <h3>Measuring Tools</h3>
+                    <p>Multimeters, testers</p>
+                    <a href="pages/products.html?category=measuring" class="btn-secondary">View</a>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-wrench"></i>
+                    <h3>Repair Tools</h3>
+                    <p>Soldering irons, tool kits</p>
+                    <a href="pages/products.html?category=repair" class="btn-secondary">View</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-products">
+        <div class="container">
+            <h2>Featured Products</h2>
+            <div class="product-grid" id="featured-products">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section class="offers">
+        <div class="container">
+            <h2>Special Offers</h2>
+            <div class="offer-grid">
+                <div class="offer-card">
+                    <img src="images/drill.jpg" alt="Drill">
+                    <h3>Power Drill 500W</h3>
+                    <p class="price">TZS 150,000 <span class="old-price">TZS 180,000</span></p>
+                    <p class="discount">17% OFF</p>
+                    <button class="btn-primary add-to-cart" data-product="drill">Add to Cart</button>
+                </div>
+                <!-- More offers -->
+            </div>
+        </div>
+    </section>
+
+    <section class="bulk-order">
+        <div class="container">
+            <h2>Bulk Orders for Professionals</h2>
+            <p>Get special discounts on large orders</p>
+            <a href="pages/bulk-order.html" class="btn-primary">Request Quote</a>
+        </div>
+    </section>
+
+    <section class="comparison">
+        <div class="container">
+            <h2>Compare Tools</h2>
+            <div class="comparison-tool">
+                <select id="product1">
+                    <option>Select Product 1</option>
+                </select>
+                <select id="product2">
+                    <option>Select Product 2</option>
+                </select>
+                <button id="compare-btn">Compare</button>
+            </div>
+            <div id="comparison-result"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Tigopesa: 0772165345 (Mussa John Buhurugo)</p>
+                    <p>Airtel Money: 0781394906 (Mlokozi Willson Kagaruki)</p>
+                    <p>Selcom Payments Available</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Delivery</h3>
+                    <p>Dar es Salaam: TZS 5,000</p>
+                    <p>Mainland: TZS 10,000</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Policies</h3>
+                    <p>Warranty Information</p>
+                    <p>Return Policy: Within 1 week</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <p>&copy; 2024 Mlokozi Electrical Tools. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/255772165345" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
